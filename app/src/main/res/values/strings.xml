@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF Modifier</string>
+    <string name="pdf_viewer">PDF Viewer</string>
+    <string name="pdf_editor">PDF Editor</string>
+    <string name="add_pdf">Add PDF</string>
+    <string name="no_pdfs_message">No PDFs yet. Tap + to add one.</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="zoom_in">Zoom In</string>
+    <string name="zoom_out">Zoom Out</string>
+    <string name="rotate">Rotate</string>
+    <string name="annotate">Annotate</string>
+    <string name="export">Export</string>
+    <string name="add_text">Add Text</string>
+    <string name="highlight">Highlight</string>
+    <string name="add_annotation">Add Note</string>
+    <string name="delete_page">Delete Page</string>
+    <string name="extract_pages">Extract Pages</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="merge_pdfs">Merge PDFs</string>
+    <string name="split_pdf">Split PDF</string>
+</resources>
